@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body{
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    background-color: rgba(15, 19, 46, 0.97);
+    margin-top: 10vh;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    width: 900px;;
+}
+main h1{
+    color: aliceblue;
+    border-bottom: solid 2px aliceblue;
+    border-top: solid 2px aliceblue;
+}
+input{
+    height: 30px;
+    text-align: center;
+    font-size: 30px;
+}
+main section{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 70px;
+    padding-right: 70px;
+    font-size: 35px;
+    gap: 10px;
+    text-align: center;
+    background-color: gray;
+}
+#pesoCLP{
+    height: 30px;
+    font-size: 20px;
+}
+
+select{
+    height: 30px;
+}
+#selector{
+    font-size: 20px;
+}
+
+button{
+    height: 30px;
+    color: white;
+    background-color: rgb(135, 195, 241);
+    font-size: 20px;
+
+}
